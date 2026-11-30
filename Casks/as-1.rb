@@ -1,7 +1,7 @@
 
 cask "as-1" do
-  version "2.00,10019"
-  sha256 "b9b38bb5d0c0bc577375cbb9f08147eeefac1b4a63f3d13d6c9f1fe2ca55a969"
+  version "2.10,10025"
+sha256 "6e28f60ca26300a01553080972153b99ba34e7ee1211cfcf9d430cbb7597d6ee"
 
   url "https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.00-beta-build10019/AS-2-V2.00-BETA-Build10019.zip"
   name "AIIO² Audio Stabilizer AS-2"
