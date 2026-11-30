@@ -1,9 +1,8 @@
-
 cask "as-1" do
   version "2.10,10025"
-sha256 "6e28f60ca26300a01553080972153b99ba34e7ee1211cfcf9d430cbb7597d6ee"
+  sha256 "6e28f60ca26300a01553080972153b99ba34e7ee1211cfcf9d430cbb7597d6ee"
 
-  url "https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.00-beta-build10019/AS-2-V2.00-BETA-Build10019.zip"
+  url "https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.10-beta-build10025/AS-2-V2.10-BETA-Build10025.zip"
   name "AIIO² Audio Stabilizer AS-2"
   desc "Dedicated pre-master audio processor with Analog Reconstruction Engine"
   homepage "https://github.com/AIIO2/AIIO2-Audio-Stabilizer"
@@ -21,8 +20,6 @@ sha256 "6e28f60ca26300a01553080972153b99ba34e7ee1211cfcf9d430cbb7597d6ee"
     macOS may require first-launch approval in Privacy & Security.
 
     Never disable macOS security protections globally.
-
-    Minimum display workspace: 1440 x 960 logical points.
 
     Real-world M1-family performance validation is still pending.
 
