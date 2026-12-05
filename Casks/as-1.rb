@@ -5,7 +5,9 @@ cask "as-1" do
   url "https://github.com/AIIO2/AIIO2-Audio-Stabilizer/releases/download/v2.10-beta-build10025/AS-2-V2.10-BETA-Build10025.zip"
   name "AIIO² Audio Stabilizer AS-2"
   desc "Dedicated pre-master audio processor with Analog Reconstruction Engine"
-  homepage "https://github.com/AIIO2/AIIO2-Audio-Stabilizer"
+  homepage "https://aiio2-audiolabs.com/as-2.html"
+
+  disable! date: "2026-12-05", because: "is no longer distributed through Homebrew; use https://aiio2-audiolabs.com/as-2.html"
 
   depends_on arch: :arm64
   depends_on macos: :sonoma
@@ -23,11 +25,20 @@ cask "as-1" do
 
     Real-world M1-family performance validation is still pending.
 
-    Homebrew users should update through Homebrew:
-      brew update
-      brew upgrade --cask aiio2/as1/as-1
+    Homebrew distribution has ended.
 
-    User Manual, license, privacy information and release notes:
-    https://github.com/AIIO2/AIIO2-Audio-Stabilizer
+    Current releases and updates are available exclusively at:
+
+    https://aiio2-audiolabs.com/as-2.html
+
+    Existing users can migrate using the integrated updater
+    or download the current release from the official website.
+
+    Install the extracted app in an independent location.
+    Do not overwrite a Homebrew-managed symlink.
+
+    Back up your existing app and sessions before uninstalling
+    any previously registered Homebrew cask.
+
   EOS
 end
